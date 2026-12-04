@@ -1,5 +1,5 @@
 [README.txt](https://github.com/user-attachments/files/34616918/README.txt)
-TWENTYFOUR EMAIL SIGNATURE STUDIO
+EMAIL SIGNATURE STUDIO
 =================================
 Open index.html in any browser, fill in "Your details", and the three designs update live.
 
